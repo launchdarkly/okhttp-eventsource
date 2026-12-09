@@ -2,6 +2,13 @@
 
 All notable changes to the LaunchDarkly EventSource implementation for Java will be documented in this file. This project adheres to [Semantic Versioning](http://semver.org).
 
+## [6.0.1](https://github.com/launchdarkly/okhttp-eventsource/compare/6.0.0...6.0.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* Reconnect a BackgroundEventSource after interrupt() instead of shutting it down ([#123](https://github.com/launchdarkly/okhttp-eventsource/issues/123)) ([8b83f04](https://github.com/launchdarkly/okhttp-eventsource/commit/8b83f0461bbaf6a86fd34d3dcb02437bee05c9ec))
+
 ## [6.0.0](https://github.com/launchdarkly/okhttp-eventsource/compare/5.0.2...6.0.0) (2026-11-03)
 
 
